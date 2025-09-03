@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de contacto - AnimWorld">
+    <title>AnimWorld - Contacto</title>
+</head>
+<body bgcolor="black" text="white">
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <table bgcolor="#1e1e1e" width="100%" cellpadding="20">
+            <tr>
+                <td align="center">
+                    <font color="#f4b400" size="7"><b>AnimWorld</b></font><br>
+                    <font color="white" size="4">Contáctanos</font>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav>
+        <table bgcolor="#2c2c2c" width="100%" cellpadding="12" cellspacing="0">
+            <tr align="center">
+                <td><a href="index.html"><font color="white">Inicio</font></a></td>
+                <td><a href="history.html"><font color="white">Historia</font></a></td>
+                <td><a href="series.html"><font color="white">Series</font></a></td>
+                <td><a href="genres.html"><font color="white">Géneros</font></a></td>
+                <td><a href="gallery.html"><font color="white">Galería</font></a></td>
+                <td><a href="news.html"><font color="white">Noticias</font></a></td>
+                <td><a href="premieres.html"><font color="white">Próximos Estrenos</font></a></td>
+                <td><a href="openings.html"><font color="white">Openings & Endings</font></a></td>
+                <td><a href="trivia.html"><font color="white">Trivias</font></a></td>
+                <td><a href="contact.html"><font color="#f4b400"><b>Contacto</b></font></a></td>
+
+            </tr>
+        </table>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+        <table width="100%" cellspacing="20">
+            <tr valign="top">
+                <td align="center">
+                    <table bgcolor="#1e1e1e" cellpadding="20" width="50%">
+                        <tr>
+                            <td>
+                                <h2><font color="#ff7043">📩 Formulario de Contacto</font></h2>
+                                <form action="#" method="post">
+                                    
+                                    <!-- NOMBRE -->
+                                    <label for="nombre">Nombre:</label><br>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+
+                                    <!-- EMAIL -->
+                                    <label for="email">Correo electrónico:</label><br>
+                                    <input type="email" id="email" name="email" placeholder="ejemplo@email.com" required><br><br>
+
+                                    <!-- TELÉFONO -->
+                                    <label for="telefono">Número de teléfono:</label><br>
+                                    <input type="number" id="telefono" name="telefono" placeholder="Tu número de contacto"><br><br>
+
+                                    <!-- SELECT -->
+                                    <label for="motivo">Motivo de contacto:</label><br>
+                                    <select id="motivo" name="motivo" required>
+                                        <option value="">Seleccione una opción</option>
+                                        <option value="sugerencia">Sugerencia</option>
+                                        <option value="pregunta">Pregunta</option>
+                                        <option value="colaboracion">Colaboración</option>
+                                        <option value="otro">Otro</option>
+                                    </select><br><br>
+
+                                    <!-- TEXTAREA -->
+                                    <label for="mensaje">Mensaje:</label><br>
+                                    <textarea id="mensaje" name="mensaje" rows="5" cols="30" placeholder="Escribe tu mensaje aquí..." required></textarea><br><br>
+
+                                    <!-- BOTÓN -->
+                                    <button type="submit" value="Enviar">Enviar</button>
+
+                                </form>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <table bgcolor="#111111" width="100%" cellpadding="15">
+            <tr>
+                <td align="center">
+                    <font color="#888888">2025 - AnimWorld | Formulario de contacto</font>
+                </td>
+            </tr>
+        </table>
+    </footer>
+
+</body>
+</html>
